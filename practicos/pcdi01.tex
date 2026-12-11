@@ -1,1 +1,195 @@
 
+% Práctico 1 — Números reales, conjuntos, funciones y derivadas
+% Curso: Cálculo Diferencial e Integral I (Física, FCIEN, Udelar)
+% Gabarit minimal, 100% portable.
+\documentclass[11pt]{article}
+\usepackage[margin=2.5cm]{geometry}
+\usepackage[spanish,es-tabla]{babel}
+\usepackage{amsmath,amssymb}
+
+\title{\textbf{Práctico 1: Números reales, conjuntos y funciones}\\
+\large Cálculo Diferencial e Integral I --- Facultad de Ciencias, Udelar}
+\author{}
+\date{}
+
+\begin{document}
+\maketitle
+
+\noindent Apellido y nombre: \rule{6cm}{0.4pt} \hfill C.I.: \rule{3cm}{0.4pt}
+
+\bigskip
+\noindent\textbf{Objetivos.} Repasar los números reales y la notación de
+conjuntos, familiarizarse con el concepto de función, dominio, imagen y
+simetrías, y practicar los primeros cálculos de derivadas que usaremos
+toda la carrera.
+
+\section{Números reales y conjuntos}
+
+\begin{enumerate}
+\item Clasificar cada número como racional o irracional:
+$\sqrt{16}$, \quad $0{,}121212\ldots$, \quad $\pi/2$, \quad
+$\sqrt{2}/\sqrt{8}$, \quad $e^{0}$, \quad $0{,}10100100010000\ldots$
+\item Escribir en notación de intervalos y dibujar sobre la recta real:
+  \[
+  A=\{x\in\mathbb{R}:\ |x-2|\le 3\},\qquad
+  B=\{x\in\mathbb{R}:\ x^2>4\},\qquad
+  C=A\cap B.
+  \]
+\item Resolver la desigualdad y expresar el conjunto solución como unión
+  de intervalos:
+  \[
+  \frac{x-1}{x+2}\ge 0.
+  \]
+  ¿Por qué no se puede ``multiplicar por el denominador'' sin
+  precaución?
+\item Simplificar usando valor absoluto:
+  $|x-3|+|3-x|$, \quad $\sqrt{(x-5)^2}$, \quad
+  $|x^2-4|$ para $|x|<1$.
+\item Verificar con la definición de valor absoluto la desigualdad
+  triangular:
+  \[
+  |a+b|\le |a|+|b|\qquad\text{para todo }a,b\in\mathbb{R}.
+  \]
+\item Completar el cuadrado y deducir que
+  $x^2+4x+5\ge 1$ para todo $x\in\mathbb{R}$.
+\end{enumerate}
+
+\section{Funciones: dominio e imagen}
+
+\begin{enumerate}
+\resume
+\item Para cada función, calcular el dominio maximal de definición:
+  \[
+  f(x)=\frac{1}{x^2-1},\quad
+  g(x)=\sqrt{x-2},\quad
+  h(x)=\frac{\sqrt{x}}{x-1},\quad
+  k(x)=\sqrt{\frac{x+1}{2-x}},\quad
+  \ell(x)=\ln(x^2-4x+3).
+  \]
+\item Componer y simplificar: sean
+  $f(x)=x^2$ y $g(x)=1/(x+1)$. Calcular
+  $f\circ g$, $g\circ f$, $f\circ f$ y sus dominios.
+  ¿Es cierto que $f\circ g=g\circ f$? Dar un contraejemplo si no lo es.
+\item Dominio e imagen de la función parte entera
+  $f(x)=\lfloor x\rfloor$. Dibujar su gráfica. ¿Es continua en
+  $x=1$?
+\item El desplazamiento de una partícula es $s(t)=t^2$ ($t$ en
+  segundos, $s$ en metros). Expresar $s$ en función de la velocidad
+  $v=2t$ y deducir $s$ como función de $v$.
+\end{enumerate}
+
+\section{Simetrías y transformaciones}
+
+\begin{enumerate}
+\resume
+\item Estudiar la paridad (par, impar, ninguna) de:
+  \[
+  x^3-x,\qquad x^4+2x^2,\qquad \frac{x}{x^2+1},\qquad
+  e^{-x^2},\qquad \sin(x)+\cos(x),\qquad \ln\frac{1+x}{1-x}.
+  \]
+\item La función $f(x)=x^2-4x+1$ no es par ni impar. Hallar $a$ tal
+  que $g(x)=f(x+a)$ sea par. ¿Qué transformación geométrica de la
+  gráfica corresponde a este desplazamiento?
+\item A partir de la gráfica de $y=x^2$, describir la gráfica de
+  \[
+  y=(x-1)^2+3,\qquad y=-\frac{1}{2}x^2,\qquad y=|x^2-1|.
+  \]
+\item Una función $f$ satisface $f(x+T)=f(x)$ para todo $x$, con
+  $T=2$. Se sabe que $f(0{,}5)=3$. ¿Qué valores de $f(x)$ se
+  pueden deducir? ¿Qué propiedad tiene la gráfica de $f$?
+\end{enumerate}
+
+\section{Continuidad (nociones básicas)}
+
+\begin{enumerate}
+\resume
+\item A partir de la gráfica (esbozar cada caso), decidir dónde son
+  continuas:
+  \[
+  f(x)=\frac{|x|}{x},\qquad
+  g(x)=
+  \begin{cases}
+    x^2 & x\le 1,\\
+    2x-1 & x>1,
+  \end{cases}\qquad
+  h(x)=
+  \begin{cases}
+    x+1 & x<1,\\
+    3 & x=1,\\
+    2x & x>1.
+  \end{cases}
+  \]
+\item Para cada caso, hallar el valor del parámetro $c$ que hace la
+  función continua en todo $\mathbb{R}$:
+  \[
+  f(x)=
+  \begin{cases}
+    cx+1 & x\le 2,\\
+    3x-1 & x>2,
+  \end{cases}\qquad
+  g(x)=
+  \begin{cases}
+    \dfrac{x^2-c^2}{x-c} & x\ne c,\\[1mm]
+    4 & x=c.
+  \end{cases}
+  \]
+\item Usar la continuidad de las funciones elementales para calcular:
+  \[
+  \lim_{x\to 2}\frac{x^2+1}{x-1},\qquad
+  \lim_{x\to 0}e^{2x}\ \text{y deducir}\ 
+  \lim_{x\to 0}\frac{e^{2x}-1}{e^{2x}+1}.
+  \]
+\item Discutir la continuidad de la función de Dirichlet:
+  $f(x)=1$ si $x$ es racional, $f(x)=0$ si $x$ es irracional.
+  ¿Es continua en algún punto?
+\end{enumerate}
+
+\section{Cálculo de derivadas}
+
+\begin{enumerate}
+\resume
+\item Con la definición (límite del cociente incremental), calcular la
+  derivada y el valor $f'(a)$ indicado:
+  \[
+  f(x)=x^2\text{ en }a=3,\qquad
+  f(x)=\frac{1}{x}\text{ en }a=2,\qquad
+  f(x)=\sqrt{x}\text{ en }a=4.
+  \]
+\item Derivar usando las reglas (suma, producto, cociente, cadena):
+  \[
+  (x^3+2x)^{10},\qquad
+  x\,e^{-x^2},\qquad
+  \frac{x}{x^2+1},\qquad
+  \sin(3x)\cos(x^2),\qquad
+  \sqrt{1+x^2},\qquad
+  \ln\!\left(\frac{x+1}{x-1}\right),\qquad
+  \tan(x).
+  \]
+\item Un cuerpo se mueve según $s(t)=t^3-6t^2+9t$ (metros). Calcular
+  la velocidad $v(t)$ y la aceleración $a(t)$. ¿En qué instantes el
+  cuerpo está en reposo? ¿Cuándo acelera?
+\item Comprobar la regla de la cadena para $f(x)=\sin(x^2)$ en
+  $x=0$: comparar $\lim_{h\to0}f(h)/h$ con
+  $(f\circ g)'(0)$ para $g(x)=x^2$.
+\item Hallar la recta tangente y la recta normal a la curva
+  $y=x^2-\frac{1}{x}$ en el punto de abscisa $x=1$.
+\item Derivadas sucesivas: para $f(x)=e^{-x^2}$, calcular
+  $f'(x)$, $f''(x)$ y conjeturar una fórmula para
+  $f^{(n)}(0)$ (los primeros valores
+  $1,\,0,\,-2,\,0,\,12,\ldots$ anticipan una estructura que
+  estudiaremos en la unidad de series).
+\end{enumerate}
+
+\section*{Punto extra}
+Un material se enfría según la ley de Newton:
+$T(t)=20+60\,e^{-0{,}1\,t}$ (grados, $t$ en minutos).
+\begin{itemize}
+\item[(a)] ¿A qué temperatura se estabiliza el material cuando
+  $t\to+\infty$?
+\item[(b)] Calcular la velocidad de enfriamiento $T'(t)$ y verificar
+  que es proporcional a la diferencia entre $T(t)$ y la temperatura
+  ambiente. ¿Cuál es la constante de proporcionalidad?
+\item[(c)] ¿En qué instante el material enfría más rápido?
+\end{itemize}
+
+\end{document}
